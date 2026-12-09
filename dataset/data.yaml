@@ -1,0 +1,6 @@
+path: /Users/yuki/Documents/test-task/dataset
+train: images/train
+val: images/eval
+nc: 1
+names:
+  0: vehicle

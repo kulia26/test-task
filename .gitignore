@@ -40,7 +40,12 @@ ENV/
 # Data, Datasets & Media (generated frames, labels, raw videos)
 # =============================================================================
 
-dataset/
+# Кадри (dataset/images) і прев'ю генеруються з відео в logs.ipynb, а фінальна
+# (вручну перевірена) розмітка — частина здачі: без неї не відтворити метрики.
+dataset/*
+!dataset/labels/
+!dataset/consensus_metadata.json
+!dataset/data.yaml
 datasets/
 
 # =============================================================================
