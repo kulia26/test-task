@@ -58,8 +58,10 @@ datasets/
 runs/
 checkpoints/
 weights/
-models/
+models/*
 outputs/
+# Trained detector from logs.ipynb (~1.8 MB) is part of the submission.
+!models/mobilenetv3_small_vehicle_det.pt
 predictions/
 wandb/
 mlruns/
