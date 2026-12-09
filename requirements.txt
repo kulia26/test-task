@@ -12,9 +12,10 @@
 # (Optional) For Linux/Windows with NVIDIA GPU, install CUDA-enabled PyTorch first:
 #   https://pytorch.org/get-started/locally/
 
-# Deep Learning & Auto-labeling (Open-Vocabulary CV models)
+# Deep Learning & Auto-labeling (Open-Vocabulary CV models & Lightweight Detector)
 torch==2.8.0
 torchvision==0.23.0
+timm>=1.0.30,<2.0.0
 transformers==4.57.6
 accelerate==1.10.1
 huggingface_hub>=0.34.0,<1.0.0

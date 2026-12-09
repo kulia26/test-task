@@ -55,10 +55,11 @@ HTML_PAGE = """<!DOCTYPE html>
     <div id="sidebar-header">
       <h2>Черга ручної перевірки (за невпевненістю)</h2>
       <select id="filter-select">
+        <option value="new_eval">Нове відео: eval_town_drone_4686108</option>
         <option value="all">Усі кадри (спадання Uncertainty)</option>
         <option value="unreviewed">Тільки неперевірені</option>
         <option value="train">Тільки Train</option>
-        <option value="eval">Тільки Eval</option>
+        <option value="eval">Тільки Eval (усі)</option>
       </select>
     </div>
     <div id="frame-list"></div>
@@ -112,6 +113,7 @@ function applyFilter() {
   const mode = document.getElementById("filter-select").value;
   filteredIdx = [];
   allFrames.forEach((f, idx) => {
+    if (mode === "new_eval" && f.video !== "eval_town_drone_4686108") return;
     if (mode === "unreviewed" && f.reviewed) return;
     if (mode === "train" && f.split !== "train") return;
     if (mode === "eval" && f.split !== "eval") return;
