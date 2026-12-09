@@ -1,0 +1,33 @@
+# Python >= 3.9
+#
+# System prerequisite (required for video probing & frame extraction in logs.ipynb):
+#   macOS:         brew install ffmpeg
+#   Ubuntu/Debian: sudo apt-get install ffmpeg
+#
+# Installation:
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# (Optional) For Linux/Windows with NVIDIA GPU, install CUDA-enabled PyTorch first:
+#   https://pytorch.org/get-started/locally/
+
+# Deep Learning & Auto-labeling (Open-Vocabulary CV models)
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+accelerate==1.10.1
+huggingface_hub>=0.34.0,<1.0.0
+safetensors>=0.4.5,<1.0.0
+
+# Image Processing, Arrays & Visualization
+numpy>=2.0.2,<2.3.0
+scipy>=1.13.1,<2.0.0
+pillow>=11.3.0,<12.0.0
+matplotlib>=3.9.4,<4.0.0
+PyYAML>=6.0.2,<7.0.0
+tqdm>=4.67.0,<5.0.0
+
+# Jupyter Environment
+notebook>=7.5.0,<8.0.0
+ipykernel>=6.29.0,<7.0.0
